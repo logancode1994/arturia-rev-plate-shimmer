@@ -63,3 +63,4 @@ Learn the dry and wet blend before you touch the pitch controls. Set the shimmer
 Arturia and Rev Plate Shimmer are trademarks of Arturia. This page is an independent write-up for Windows users and is not affiliated with or endorsed by the vendor.
 
 <!-- m:e103d24a82 -->
+
